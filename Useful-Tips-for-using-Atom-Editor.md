@@ -11,10 +11,23 @@
 * **highlight-selected**: highlight words with same spelling, speed up debugging spelling errors.
 * **open-recent**
 * **minimap**
+* **git-clone**
 * **git-plus**
 * **git-diff**
+* **git-time-machine**
+* **merge-conflicts** 
+* **color-picker**: a palette for picking colours 
 * **pigments**: used for color highlighting and manipulation of designing GUI
 * **material**: awesome theme
+* **script-runner**: allows you to run scripts in Atom
+* **atom-live-server** 
+* **browser-plus**
+* **open-in-browser** 
+* **wakatime**: used to show workflow metrics
+* **terminal-plus**
+* **jumpy**
+* **atom-ternjs**: auto complete engine for javascript
+
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
