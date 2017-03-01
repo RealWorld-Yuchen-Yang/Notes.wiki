@@ -9,6 +9,7 @@ cmd+shift+f
 * **highlight-selected**: highlight words with same spelling, speed up debugging spelling errors.
 * **open-recent**
 * **minimap**
+* **git-plus**
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
