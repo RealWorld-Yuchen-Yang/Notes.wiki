@@ -10,6 +10,7 @@ cmd+shift+f
 * **open-recent**
 * **minimap**
 * **git-plus**
+* **git-diff**
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
