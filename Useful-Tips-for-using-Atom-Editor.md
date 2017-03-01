@@ -11,6 +11,7 @@ cmd+shift+f
 * **minimap**
 * **git-plus**
 * **git-diff**
+* **pigments**: used for color highlighting and manipulation of designing GUI
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
@@ -18,5 +19,4 @@ when searching for linter for a specific language, just type linter-xxx
 * **linter-jscs**
 * **linter-jshint**
 * **javscript-snippets**
-
 
