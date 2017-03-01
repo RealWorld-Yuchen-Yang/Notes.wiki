@@ -27,6 +27,8 @@
 * **terminal-plus**
 * **jumpy**
 * **atom-ternjs**: auto complete engine for javascript
+* **atom-beautify**: beautifies the source code
+
 
 
 #Linter and Hinters
