@@ -8,6 +8,7 @@ cmd+shift+f
 * **emmet**:Text Editor with shortcuts to edit HTML & CSS
 * **highlight-selected**: highlight words with same spelling, speed up debugging spelling errors.
 * **open-recent**
+* **minimap**
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
