@@ -17,3 +17,6 @@ Used for showing line information/error/warning, etc.<br/>
 when searching for linter for a specific language, just type linter-xxx
 * **linter-jscs**
 * **linter-jshint**
+* **javscript-snippets**
+
+
