@@ -4,6 +4,9 @@ cmd+t
 #Search in project directory
 cmd+shift+f
 
+#Show command hints and corresponding shortcuts(if any)
+cmd+shift+p
+
 #Nice configurations
 * Settings->Editor->Scroll pass end, allow editor to pass end of file without manually tap "space"
 
