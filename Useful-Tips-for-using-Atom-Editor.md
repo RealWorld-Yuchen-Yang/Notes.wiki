@@ -4,7 +4,10 @@ cmd+t
 #Search in project directory
 cmd+shift+f
 
-#Useful customization packages
+#Nice configurations
+* Settings->Editor->Scroll pass end, allow editor to pass end of file without manually tap "space"
+
+#Useful customization packages and themes
 * **emmet**:Text Editor with shortcuts to edit HTML & CSS
 * **highlight-selected**: highlight words with same spelling, speed up debugging spelling errors.
 * **open-recent**
@@ -12,6 +15,7 @@ cmd+shift+f
 * **git-plus**
 * **git-diff**
 * **pigments**: used for color highlighting and manipulation of designing GUI
+* **material**: awesome theme
 
 #Linter and Hinters
 Used for showing line information/error/warning, etc.<br/>
