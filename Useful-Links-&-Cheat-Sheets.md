@@ -1,3 +1,5 @@
 * Cheet Sheet Org: http://www.cheat-sheets.org/
 * Spring Framework4: https://www.cheatography.com/danielfc/cheat-sheets/spring-framework-4/
-* UML Cheetsheet: https://msdn.microsoft.com/en-us/library/dd409436.aspx
+* UML Cheetsheet:
+  1. UML With Concetp Explaination: https://msdn.microsoft.com/en-us/library/dd409436.aspx
+  2. UMLet Sample Diagrams: http://www.itmeyer.at/umlet/uml2/
