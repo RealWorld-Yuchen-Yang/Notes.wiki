@@ -4,3 +4,4 @@
 * UML Cheetsheet:
   1. UML With Concept Explaination: https://msdn.microsoft.com/en-us/library/dd409436.aspx
   2. UMLet Sample Diagrams: http://www.itmeyer.at/umlet/uml2/
+* Gradle DSL Reference: https://docs.gradle.org/3.4.1/dsl/
