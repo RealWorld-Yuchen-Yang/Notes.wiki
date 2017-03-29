@@ -6,5 +6,5 @@ Usage Location:
 Syntax: 
 Usage Location: 
 
-# Gradle: 
+# Gradle 
 Syntax **$VARIALBE_NAME**, Location: build.gradle's " " style string
