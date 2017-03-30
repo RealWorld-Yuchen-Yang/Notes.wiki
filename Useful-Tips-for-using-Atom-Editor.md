@@ -1,4 +1,4 @@
-#Useful Shortcuts
+# Useful Shortcuts
 * Search for file: **cmd+t**
 * Search in project directory: **cmd+shift+f**
 * Show command hints and corresponding shortcuts(if any): **cmd+shift+p**
