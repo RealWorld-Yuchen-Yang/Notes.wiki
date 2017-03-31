@@ -20,7 +20,9 @@
 * **pigments**: used for color highlighting and manipulation of designing GUI
 * **material**: awesome theme
 * **script-runner**: allows you to run scripts in Atom
-* **atom-live-server**, by using **control+option+3**, we open a local server who serves the current file at 127.0.0.1:3000
+* **atom-live-server**<br/>
+  * by using **control+option+3**, we open a local server who serves the current file at 127.0.0.1:3000<br/>
+  * by using **control+option+q**, we can close the server
 * **browser-plus**
 * **open-in-browser** 
 * **wakatime**: used to show workflow metrics
