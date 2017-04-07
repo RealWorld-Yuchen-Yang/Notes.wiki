@@ -40,3 +40,4 @@ when searching for linter for a specific language, just type linter-xxx
 * **linter-jscs**
 * **linter-jshint**
 * **javscript-snippets**
+* **autocomplete-xml**
