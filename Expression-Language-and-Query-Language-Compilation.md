@@ -1,8 +1,37 @@
-# JSP EL
-Syntax: ${ }
+# JSP 
+* Scriptlet: **<% %>**, normal java code
+
+* Directives: **<%@ %>**, container translation instructions
+    * page directive: defines page-specific properties, <br/>
+      e.g. **<%@  page import="foo.*" session="false" %>**
+    * taglib directive: defines tag libraries available to the JSP, <br/>
+      e.g. **<%@ taglib tagdir="/WEB-INF/tags/XXX" prefix="XXX" %>**
+    * include directive: defines text and code that gets added into the current page, <br/>
+      e.g. **<%@ include file="XXX.html" %>**<br/>
+      This lets you build reusable chunks(like a standard page heading or navigation bar<br/>
+      that can be added to each page without having to duplicate all that code in each JSP
+
+* Declarations: **<%! %>**<br/>
+Declarations are for declaring members(variables & methods) of generated servlet class<br/>
+this is added outside the generated service() method,<br/>
+which means you can declare both static variables and methods<br/>
+note in the tag, ";" should be pended in the end
+
+* Java expression: **<%= %>**, prints out result between tags(which is used as println()'s argument)<br/>
+note in the tag, there should be no tailing ";"
+
+* EL: Syntax: **${ }**<br/>
+It is bad to write Java code in JSP,<br/>
+to avoid this, we should write EL in the JSP pages and use it to call Java method somewhere else.
+
+* Actions: 
+    * Standard Action: <br/>
+      e.g. **<jsp:include page="xxx.jsp">**
+    * Other Action: <br/>
+      e.g. **<c:set var="rate" value=32>**
 
 # SpEL(Spring Expression Language)
-Syntax: ${@myBean.doSomething()}<br/>
+Syntax: **${@myBean.doSomething()}**<br/>
 Usage Location: 
 
 # HQL(Hibernate Query Language)
