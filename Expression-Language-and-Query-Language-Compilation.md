@@ -1,9 +1,12 @@
+# JSP EL
+Syntax: ${ }
+
 # SpEL(Spring Expression Language)
-Syntax: ${@myBean.doSomething()}
+Syntax: ${@myBean.doSomething()}<br/>
 Usage Location: 
 
 # HQL(Hibernate Query Language)
-Syntax: 
+Syntax: <br/>
 Usage Location: 
 
 # Gradle 
