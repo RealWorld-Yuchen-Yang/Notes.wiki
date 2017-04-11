@@ -1,3 +1,5 @@
+# This page is used to document expression syntaxes that do not have IDE lint/hint support
+
 # JSP 
 * Scriptlet: **<% %>**, normal java code
 
