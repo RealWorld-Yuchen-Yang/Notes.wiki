@@ -45,5 +45,16 @@ Usage Location:
 * 在build.gradle， 以'NAME'格式声明的变量， 会被gradle的parsing缓存， 在整个顺序parsing结束后才会被查询，所以这样使用的变量或方法不用按顺序定义
 
 # Bash Shell 
-* Arithmetic expansion syntax: **$((expression))**, which performs arithmetic operations
-* Brace expansion syntax: **{PATTERN{NESTED_PATTERN}}**, which used as a section of a command line. and expands to a sequence of outputs conforming the above pattern
+* **Arithmetic expansion** syntax: **$((expression))** <br/>
+  performs arithmetic operations<br/>
+* **Brace expansion** syntax: **{PATTERN{NESTED_PATTERN}}**<br/> 
+  used as a section of a command line. and expands to a sequence of outputs conforming the above pattern
+* **Parameter expansion** syntax: **$PARAMETER_NAME**<br/>
+  shell expands this symbol with the value of this variable
+* **Command substitution** syntax: **$(COMMAND_WITH_ARGUMENTS)** or older version 'COMMAND_WITH_ARGUMENTS'<br/>
+  allows user to use output of the command as an substitution
+* **Quoting**
+  * **Double Quote  " "**: parameter expansion, arithmetic expansion and command substitution are still available, use backslash(\) to escape special meanings, i.e. "$", "!", "&", "\"
+  * **Single Quote ' '**: all expansions are escaped. 
+    
+
