@@ -58,7 +58,8 @@ Usage Location:
   * **Single Quote ' '**: all expansions are escaped. 
     
 # Thymeleaf
-Standard Expression Syntax, page17 of usingthymeleaf.pdf
+Standard Expression Syntax, page17 of usingthymeleaf.pdf<br/>
+For more information, Thymeleaf 3.0 doc can be found at http://www.thymeleaf.org/documentation.html
 * Simple expressions
     * Variable Expressions: ${ },
       OGNI(Object-Graph Navigation Language) syntax
@@ -123,4 +124,3 @@ Standard Expression Syntax, page17 of usingthymeleaf.pdf
 * Special tokens:
     * No-Operation: _,
           the idea behind this token is to specify that the desired result for an expression is to do nothing
-
