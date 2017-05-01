@@ -42,7 +42,7 @@ to avoid this, we should write EL in the JSP pages and use it to call Java metho
 
 * Referencing beans, properties and methods
     SpEL can allow one bean to reference another bean by its **ID**<br/>
-    i.e. <property name="instrument" value="#{saxophoneID}"<br/>
+    i.e. <property name="instrument" value="#{saxophoneID}"><br/>
     after getting the reference of the bean, we can also use that reference to extract properties and invoke methods<br/>
     Note:<br/>
       The way to avoid the dreaded NullPointerException in SpEL is to use the null-safe accessor **'?.'**<br/>
