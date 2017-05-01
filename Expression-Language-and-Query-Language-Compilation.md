@@ -32,9 +32,66 @@ to avoid this, we should write EL in the JSP pages and use it to call Java metho
     * Other Action: <br/>
       e.g. **<c:set var="rate" value=32>**
 
-# SpEL(Spring Expression Language)
-Syntax: **${@myBean.doSomething()}**<br/>
-Usage Location: 
+# SpEL(Spring Expression Language)<br/>
+* Literal Values
+    Literal values can be wired into bean's property by using<br/>
+    #{ }, a clue to Spring that the content that they contains a SpEL expression,<br/>
+    it can be mixed with non-SpEL values<br/>
+    i.e. <property name="count" value="#{5}"/><br/>
+    Note: Literal String values can be expressed in SpEL with either ' ' or " "<br/>
+
+* Referencing beans, properties and methods
+    SpEL can allow one bean to reference another bean by its **ID**<br/>
+    i.e. <property name="instrument" value="#{saxophoneID}"<br/>
+    after getting the reference of the bean, we can also use that reference to extract properties and invoke methods<br/>
+    Note:<br/>
+      The way to avoid the dreaded NullPointerException in SpEL is to use the null-safe accessor **'?.'**<br/>
+      i.e. <property name="song" value="#{songSelector.selectSoong()?.toUpperCase()}"<br/>
+
+* Working with types
+    The key to working with class-scoped methods and constants in SpEL is to use the<br/>
+    T() operator. It will return a Class-typed Object<br/>
+    i.e. <property name="nultiplier" value="#T(java.lang.Math).PI"/><br/>
+
+* Performing operations on SpEL values
+    * Arithmetic: +, -, *. /, %, ^
+    * Relational: <, >, ==, <=, >=,<br/>
+                      lt, gt, eq, le, ge<br/>
+                      Note: the <, > symbols pose a problem when using these expressions in Spring's XML configuration,<br/>
+                            so in the XML, it is better use the textural relational operators<br/>
+    * Logical: and, or, not, !
+    * Conditional: ?:(ternary), ?:(Elvis)
+                      Note: a common use of the ternary operator is to check for a null value and to wire a default value in the event of a null
+                            This can be done by using ?: for clarity
+    * Regular expression: matches
+      i.e.
+        <property name="validEmail" value="#{admin.email matches '[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.com'}"/>
+
+    * Shifting through collections in SpEL
+       * Accessing collection members by using the [INDEX or 'KEY'] operator
+       * In addition to reading properties from a <util:propertise> declared collection,
+              Spring makes two special selections of properties available to SpEL:
+           * systemEnvironment, contains all of the environment variables on the machine running the application
+           * systemProperties, contains all of the properties that were set in Java as the application started.
+                                    (typically using the -D argument)<br/>
+                                    i.e. -Dapplication.home=/etc/myapp<br/>
+                                         then you could wire that value into the homePath<br/>
+                                         <property name="homePath" value="#{systemProperties['application.home']}"/><br/>
+       * **.?[CONDITION_EXPRESSION]** operator, Selecting collection members satisfies the CONDITION_EXPRESSION
+        i.e. <property name="bigCities" value="#{cities.?[population gt 100000]}"/>
+
+       * **.^[CONDITION_EXPRESSION]**, select first element from the collection satisfying the CONDITION_EXPRESSION
+              **.$[CONDITION_EXPRESSION]**, select last element from the collection satisfying the CONDITION_EXPRESSION
+
+      * **.![DESIRED_VALUE_EXPRESSION]**, projection operator, used to collect a particular property from each collection elements
+        i.e. <property name="cityNames" value="#{cities.![name + ', ' + state]}"/>
+
+* Using SpEL should be with caution,
+        for SpEL expressions are ultimately just Strings that are tricky to test<br/>
+        and have no IDE support for syntax checking<br/>
+
+* SpEL can be used in both XML and Annotations
+
 
 # HQL(Hibernate Query Language)
 Syntax: <br/>
