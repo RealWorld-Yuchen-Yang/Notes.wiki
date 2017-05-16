@@ -10,7 +10,13 @@
 * customizing config files
     * declare config file location environment variable **HADOOP_CONF_DIR**, then export
     * declare the above four config files
+
+# Format the HDFS before running Hadoop
+**hfs namenode -format**
+
 # sbin directory: /usr/local/Cellar/hadoop/2.7.2/sbin
+(Note: running the following scripts are before logging into to the HDFS, also include sbin in the environment path is convenient)
+
     * start-dfs.sh
     * start-yarn.sh
     * mr-jobhistory-daemon.sh, mr-jobhistory-daemon.sh [start|stop] historyserver
