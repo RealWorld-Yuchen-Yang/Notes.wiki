@@ -7,7 +7,10 @@
     * **hdfs-site.xml**
     * **mapred-site.xml**
     * **yarn-site.xml**
-# sbin directory /usr/local/Cellar/hadoop/2.7.2/sbin
+* customizing config files
+    * declare config file location environment variable **HADOOP_CONF_DIR**, then export
+    * declare the above four config files
+# sbin directory: /usr/local/Cellar/hadoop/2.7.2/sbin
     * start-dfs.sh
     * start-yarn.sh
     * mr-jobhistory-daemon.sh, mr-jobhistory-daemon.sh [start|stop] historyserver
