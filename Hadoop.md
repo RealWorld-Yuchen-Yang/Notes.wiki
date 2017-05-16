@@ -29,7 +29,7 @@
     * resource manager: http://localhost:8088/
     * history server: http://localhost:19888/
 
-Note: either Web UI or log directory (in Hadoop installation directory) can be used to verify running status
+Note: either Web UI or log directory (in Hadoop installation directory **/usr/local/Cellar/hadoop/2.7.2/libexec/logs**) can be used to verify running status
 
 # Useful External Links
 * https://dtflaneur.wordpress.com/2015/10/02/installing-hadoop-on-mac-osx-el-capitan/
