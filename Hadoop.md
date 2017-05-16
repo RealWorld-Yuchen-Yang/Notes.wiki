@@ -7,6 +7,12 @@
     * **hdfs-site.xml**
     * **mapred-site.xml**
     * **yarn-site.xml**
+# sbin directory /usr/local/Cellar/hadoop/2.7.2/sbin
+    * start-dfs.sh
+    * start-yarn.sh
+    * mr-jobhistory-daemon.sh, mr-jobhistory-daemon.sh [start|stop] historyserver
+    * stop-dfs.sh
+    * stop-yarn.sh
 
 # Useful External Links
 * https://dtflaneur.wordpress.com/2015/10/02/installing-hadoop-on-mac-osx-el-capitan/
