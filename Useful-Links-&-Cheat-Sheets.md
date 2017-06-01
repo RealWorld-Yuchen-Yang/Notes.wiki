@@ -6,3 +6,4 @@
   2. UMLet Sample Diagrams: http://www.itmeyer.at/umlet/uml2/
   3. PlantUML Class Diagram Text Notations: http://plantuml.com/class-diagram
 * Gradle DSL Reference: https://docs.gradle.org/3.4.1/dsl/
+* Online Regular Expression: https://regex101.com/
