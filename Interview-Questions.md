@@ -32,3 +32,16 @@
 
 # Database
 1. 分库存表， 并发
+
+# Cloud Computing
+# Service Model 
+![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Cloud_computing_layers.png)
+## Software Architecture And System Design
+### SOA (Service-Oriented Architecture)
+* It is a style of software design where services are provided to the other components by application components, through a communication protocol over a network. <br/>
+* One can implement SOA using any service-based technology, such as Jini, CORBA or REST
+* Architecture can operate independently of specific technologies and can therefore be implemented using a wide range of technologies, including
+    * Messaging, e.g. with ActiveMQ, JMS, RabbitMQ
+    * RESTful HTTP, with Representational state transfer (REST) constituting its own constrains-based architectural style.
+
+
