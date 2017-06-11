@@ -7,3 +7,4 @@
   3. PlantUML Class Diagram Text Notations: http://plantuml.com/class-diagram
 * Gradle DSL Reference: https://docs.gradle.org/3.4.1/dsl/
 * Online Regular Expression: https://regex101.com/
+* Java EE Support Patterns: http://javaeesupportpatterns.blogspot.ca
