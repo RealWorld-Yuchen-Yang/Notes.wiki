@@ -8,3 +8,4 @@
 * Gradle DSL Reference: https://docs.gradle.org/3.4.1/dsl/
 * Online Regular Expression: https://regex101.com/
 * Java EE Support Patterns: http://javaeesupportpatterns.blogspot.ca
+* Machine Learning (TensorFlow): https://www.tensorflow.org 
