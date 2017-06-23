@@ -10,3 +10,4 @@
 * Java EE Support Patterns: http://javaeesupportpatterns.blogspot.ca
 * Machine Learning (TensorFlow): https://www.tensorflow.org 
 * Spring Cloud: http://cloud.spring.io/spring-cloud-static/Dalston.SR1/
+* Lambda Refactoring tool: http://refactoring.info/tools/LambdaFicator/
