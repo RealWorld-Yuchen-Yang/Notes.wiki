@@ -9,3 +9,4 @@
 * Online Regular Expression: https://regex101.com/
 * Java EE Support Patterns: http://javaeesupportpatterns.blogspot.ca
 * Machine Learning (TensorFlow): https://www.tensorflow.org 
+* Spring Cloud: http://cloud.spring.io/spring-cloud-static/Dalston.SR1/
