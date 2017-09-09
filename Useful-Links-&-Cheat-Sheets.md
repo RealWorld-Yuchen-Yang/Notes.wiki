@@ -11,3 +11,4 @@
 * Machine Learning (TensorFlow): https://www.tensorflow.org 
 * Spring Cloud: http://cloud.spring.io/spring-cloud-static/Dalston.SR1/
 * Lambda Refactoring tool: http://refactoring.info/tools/LambdaFicator/
+* How to configure multiple GitHub accounts in one computer: https://code.tutsplus.com/tutorials/quick-tip-how-to-work-with-github-and-multiple-accounts--net-22574
